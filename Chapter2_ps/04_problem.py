@@ -1,0 +1,5 @@
+a=int(input("Enter the value of a: "))
+b=int(input("Enter the value iof b: "))
+
+print("a is greater than b",a>b)
+
